@@ -1,0 +1,18 @@
+GIT VERSION CONTROL ASSIGNMENT
+
+Objective:
+To understand and implement version control using Git.
+
+Git:
+Git is a distributed version control system.
+
+Operations:
+1. Repository initialization
+2. Adding files
+3. Committing changes
+4. Pushing changes
+5. Pulling changes
+6. Branch creation
+7. Tag creation
+
+
