@@ -14,5 +14,9 @@ Operations:
 5. Pulling changes
 6. Branch creation
 7. Tag creation
+Additional Information:
 
+Git allows multiple developers to collaborate.
+Git maintains the history of modifications.
+Git allows us to restore previous versions.
 
